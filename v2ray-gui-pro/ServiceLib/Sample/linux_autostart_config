@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Exec=$ExecPath$
+Hidden=false
+NoDisplay=false
+X-GNOME-Autostart-enabled=true
+Name[en_US]=V2Ray GUI Pro
+Name=V2Ray GUI Pro
+Comment[en_US]=V2Ray GUI Pro
+Comment=V2Ray GUI Pro
