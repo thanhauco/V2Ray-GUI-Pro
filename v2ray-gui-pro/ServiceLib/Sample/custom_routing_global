@@ -1,0 +1,27 @@
+[
+	{
+		"remarks": "udp443",
+		"outboundTag": "block",
+		"port": "443",
+		"network": "udp"
+	},
+	{
+		"remarks": "IP",
+		"outboundTag": "direct",
+		"ip": [
+			"geoip:private"
+		]
+	},
+	{
+		"remarks": "",
+		"outboundTag": "direct",
+		"domain": [
+			"geosite:private"
+		]
+	},
+	{
+		"remarks": "",
+		"port": "0-65535",
+		"outboundTag": "proxy"
+	}
+]
