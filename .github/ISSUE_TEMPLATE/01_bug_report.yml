@@ -1,0 +1,102 @@
+name: Bug 
+description: ，。
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ###  Bug ：
+        > ** **
+        > **✓ 。**
+        > **✓ 。**
+        > **✓ 。**
+        > **✓ 。**
+
+        ---
+
+  - type: input
+    id: "os-version"
+    attributes:
+      label: ""
+      description: ""
+    validations:
+      required: true
+
+  - type: input
+    id: "expectation"
+    attributes:
+      label: ""
+      description: ""
+    validations:
+      required: true
+
+  - type: textarea
+    id: "describe-the-bug"
+    attributes:
+      label: ""
+      description: ""
+    validations:
+      required: true
+
+  - type: textarea
+    id: "reproduction-method"
+    attributes:
+      label: ""
+      description: "BUG"
+      placeholder: ""
+    validations:
+      required: true
+
+  - type: textarea
+    id: "gui-log"
+    attributes:
+      label: ""
+      description: "guiLogs"
+      placeholder: "："
+    validations:
+      required: true
+
+  - type: textarea
+    id: "core-log"
+    attributes:
+      label: ""
+      description: ""
+      placeholder: "："
+    validations:
+      required: true
+
+  - type: textarea
+    id: "more"
+    attributes:
+      label: ""
+      description: ""
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: "latest-version"
+    attributes:
+      label: ""
+      description: ""
+      options:
+        - label: 
+          required: true
+
+  - type: checkboxes
+    id: "issues"
+    attributes:
+      label: "issues"
+      description: ""
+      options:
+        - label: 
+          required: true
+
+  - type: checkboxes
+    id: "system-version"
+    attributes:
+      label: ""
+      description: ""
+      options:
+        - label: 
+          required: true

@@ -1,0 +1,9 @@
+blank_issues_enabled: false
+
+contact_links:
+  - name: Discussions / 
+    url: https://github.com/thanhauco/V2Ray GUI Pro/discussions
+    about:  Discussions。
+  - name: Wiki / 
+    url: https://github.com/thanhauco/V2Ray GUI Pro/wiki
+    about: 。
