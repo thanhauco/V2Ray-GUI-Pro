@@ -1,0 +1,34 @@
+name: Feature 
+description: ""
+title: "[Feature request]: "
+labels: ['enhancement']
+body: 
+- type: input
+  id: problem
+  attributes:
+    label: 
+    description: "。"
+    placeholder: "……，……"
+  validations:
+    required: true
+- type: input
+  id: way-to-solve
+  attributes:
+    label: 
+    description: ""
+  validations:
+    required: true
+- type: input
+  id: instead
+  attributes:
+    label: 
+  validations:
+    required: false
+- type: checkboxes
+  id: "issues"
+  attributes:
+    label: "issues"
+    description: ""
+    options:
+      - label: 
+        required: true
