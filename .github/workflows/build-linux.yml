@@ -116,7 +116,7 @@ jobs:
         fetch-depth: '0'
 
     - name: Restore build artifacts
-      uses: actions/download-artifact@v7
+      uses: actions/download-artifact@v8
       with:
         name: V2Ray GUI Pro-linux
         path: ${{ github.workspace }}/V2Ray GUI Pro/Release
